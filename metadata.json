@@ -1,0 +1,6 @@
+{
+  "name": "PROTEIN X",
+  "description": "Clean, cold-filtered whey isolates, micronized creatine, and clinical-dose pre-workouts engineered for athletes who demand zero fillers and maximum output.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
